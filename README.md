@@ -10,13 +10,15 @@ It demonstrates an end-to-end experimental framework combining generative modell
 
 ---
 
-## Kaggle Notebook
+## Kaggle Notebook and Write-Up
 
 The original notebook is available on [Kaggle](https://www.kaggle.com/code/utkarshjain76/can-synthetic-data-replace-real-data).
 
 The notebook is designed to run on Kaggle and Google Colab with GPU acceleration. It includes configurable execution profiles for smoke testing, exploratory experiments, and larger benchmark runs.
 
 The experiments use CIFAR-10 as the primary dataset and Fashion-MNIST as a secondary evaluation domain.
+
+Read out the full interesting mathematical logic behind the above notebook on [Kaggle](https://kaggle.com/writeups/utkarshjain76/can-synthetic-data-replace-real-data)
 
 ---
 
